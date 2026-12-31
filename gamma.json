@@ -1,9 +1,9 @@
 {
   "station": "Budapest II. ker. THHE",
   "station_code": "HU0350",
-  "value": 87.0,
+  "value": 89.0,
   "unit": "nSv/h",
-  "updated_utc": "2026-12-31T03:49:57.445656Z",
+  "updated_utc": "2026-12-31T11:56:50.568316Z",
   "source": "https://www.katasztrofavedelem.hu/modules/hattersugarzas/aktualis_adatsor",
   "stale": false
 }
